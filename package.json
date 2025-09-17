@@ -1,0 +1,17 @@
+{
+  "name": "fire-insurance-backend",
+  "version": "1.0.0",
+  "description": "A Node.js backend to calculate fire insurance premiums.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0",
+    "uuid": "^9.0.1"
+  }
+}
